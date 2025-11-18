@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="3;URL='https://www.google.com/search?sca_esv=5a1ec5f7868eb06c&rlz=1CDGOYI_enFR1136FR1136&hl=fr&cs=0&sxsrf=AE3TifNitd80v0dQvc4urTL_DNAgiCs_dg:1763477608464&q=free+-+boutique+cannes+avis&ludocid=12154634015868546139&ibp=gwp;0,7&sa=X&ved=2ahUKEwim5K-D-vuQAxVFKvsDHZaAK4UQ9fQ9fQKegQIJhAF&biw=402&bih=676&dpr=3#lkt=LocalPoiReviews&lpg=cid:CgIgAQ%3D%3D'">
+  <title>Merci pour votre avis</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      text-align: center; 
+      padding-top: 80px; 
+      font-size: 22px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    p { margin: 0 20px; }
+  </style>
+</head>
+<body>
+  <p>Merci pour votre passage en boutique !<br>
+  N’hésitez pas à mentionner mon prénom <b>(Anthony)</b> dans votre avis 😊<br><br>
+  Vous allez être redirigé vers la page d’avis Google…</p>
+</body>
+</html>
